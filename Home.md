@@ -1,5 +1,5 @@
 # Welcome to the ISC3U-Assignment2 wiki!
-
+![](https://github.com/kwood3/ISC3U-Assignment2/blob/master/Assign2/ProgramPreview.gif)
 ## What is this program?
 This program stores encrypted passwords for 3 different users:
 * **User:** Bob
@@ -18,6 +18,3 @@ Once the user is logged in, they enter an exercise selection screen, where they 
 * **Bob:** Can run exercises 1-6
 * **Joe:** Can run exercises 7-12
 * **Admin:** Can run any exercise (1-12)
-
-## Here is a preview:
-![](https://github.com/kwood3/ISC3U-Assignment2/blob/master/Assign2/ProgramPreview.gif)
